@@ -1,0 +1,25 @@
+# The URL the site will be built for
+base_url = "https://chou-zen.github.io"
+
+output_dir = "docs"
+
+# Whether to automatically compile all Sass files in the sass directory
+compile_sass = true
+
+# Whether to build a search index to be used later on by a JavaScript library
+build_search_index = false
+
+theme="wiki-like"
+generate_feeds = false 
+minify_html = true 
+
+[markdown]
+bottom_footnotes = true
+highlighting.light_theme = "github-light" 
+highlighting.dark_theme = "github-dark" 
+smart_punctuation = true 
+insert_anchor_links = "heading" 
+
+[extra]
+server_side_katex = false 
+server_side_mermaid = false
